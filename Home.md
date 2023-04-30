@@ -23,4 +23,4 @@ CG/
   textures/
 ```
 
-[Assets](https://github.com/sharktacos/OpenColorIO-configs/wiki/Assets)
+# [Assets](https://github.com/sharktacos/OpenColorIO-configs/wiki/Assets)
