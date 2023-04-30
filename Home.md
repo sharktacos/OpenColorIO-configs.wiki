@@ -22,3 +22,5 @@ CG/
       slap_comps/
   textures/
 ```
+
+[Assets](https://github.com/sharktacos/OpenColorIO-configs/wiki/Assets)
