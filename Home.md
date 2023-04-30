@@ -7,11 +7,11 @@ CG/<br>
     - mod/
     - rig
     - tex/
-- shots/
+- [Shots](https://github.com/sharktacos/OpenColorIO-configs/wiki/Shots)/
     - anim/
     - fx/
     - light/
-    - publish/
+    - [Publish](https://github.com/sharktacos/OpenColorIO-configs/wiki/Publish)/
         - Alembic/
         - vdb/
         - ref_footage/
