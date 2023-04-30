@@ -1,4 +1,4 @@
-# My menu
+# Contents
 * [Home][home]
 * [CG Directories][dir]
 * [Assets][assets]
